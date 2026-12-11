@@ -1,0 +1,11 @@
+{
+  "display_name": "桌宠换装 (Pet Customizer)",
+  "loading_order": 100,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "local",
+  "version": "1.0.0",
+  "homePage": ""
+}
